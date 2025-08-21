@@ -1,0 +1,13 @@
+Learner Cartography - Student Profiles
+
+Section Title: Every Student, A Universe
+
+Personas:
+- Maya: Visual learner needing structure → Color-coded systems and visual schedules
+- Alex: Kinesthetic explorer → Movement breaks and hands-on activities  
+- Jordan: Analytical thinker → Step-by-step problem breakdowns
+- Sam: Creative storyteller → Narrative-based learning connections
+- Riley: Collaborative spirit → Peer partnerships and group projects
+- Taylor: Independent researcher → Choice boards and self-directed paths
+
+Each pin connects to detailed strategies tailored for individual learning needs.
